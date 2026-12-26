@@ -11,7 +11,8 @@ description: "Lateef Adeleke is a PhD researcher in linguistics working on low-r
       <p>I study African languages and develop speech technologies for languages with limited resources. My current research focuses on Uneme, an Edoid language of Nigeria, combining fieldwork, grammatical description and automatic speech recognition.</p>
       <div class="link-list">
         <a href="mailto:ladeleke@rochester.edu">Email</a>
-        <a href="/cv/LATEEF_ADETUNJI_ADELEKE_CV.pdf">CV (PDF)</a>
+        <a href="/cv/LATEEF_ADETUNJI_ADELEKE_CV.pdf">Academic CV</a>
+        <a href="/cv/Lateef_Adeleke_Industry_CV.pdf">Industry CV</a>
         <a href="https://scholar.google.com/citations?user=X0P-tGcAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://github.com/LateefAdeleke">GitHub</a>
         <a href="https://huggingface.co/ladeleke">Hugging Face</a>
