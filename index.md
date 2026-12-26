@@ -3,273 +3,64 @@ layout: default
 title: "Lateef Adeleke | Low-Resource Language Technology & Linguistics"
 description: "Lateef Adeleke is a PhD researcher in linguistics working on low-resource speech technology, language documentation, African languages, and linguistically informed AI."
 ---
-
-<section class="hero">
-  <div class="shell hero-grid">
-    <div>
-      <p class="eyebrow">Linguistics · Speech Technology · African Languages</p>
+<div class="shell">
+  <section class="intro">
+    <div class="intro-text">
       <h1>Lateef Adeleke</h1>
-      <p class="hero-title">PhD Researcher in Linguistics & Low-Resource Language Technology</p>
-      <p class="hero-copy">I build <strong>datasets, linguistic analyses, and computational tools for underdescribed African languages</strong>. My work connects primary fieldwork with corpus development, grammatical analysis, low-resource speech modeling, and linguistically informed AI evaluation.</p>
-      <div class="button-row">
-        <a class="btn primary" href="/research/">Explore my research</a>
-        <a class="btn" href="/cv/LATEEF_ADETUNJI_ADELEKE_CV.pdf">CV</a>
-        <a class="btn" href="https://scholar.google.com/citations?user=X0P-tGcAAAAJ&hl=en">Google Scholar</a>
-        <a class="btn" href="https://github.com/LateefAdeleke">GitHub</a>
+      <p class="affiliation">PhD Candidate in Linguistics<br>University of Rochester</p>
+      <p>I study African languages and develop speech technologies for languages with limited resources. My current research focuses on Uneme, an Edoid language of Nigeria, combining fieldwork, grammatical description and automatic speech recognition.</p>
+      <div class="link-list">
+        <a href="mailto:ladeleke@rochester.edu">Email</a>
+        <a href="/cv/LATEEF_ADETUNJI_ADELEKE_CV.pdf">CV (PDF)</a>
+        <a href="https://scholar.google.com/citations?user=X0P-tGcAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://github.com/LateefAdeleke">GitHub</a>
+        <a href="https://huggingface.co/ladeleke">Hugging Face</a>
       </div>
     </div>
-    <img class="hero-photo" src="/assets/img/IMG_DBB163E1E59E-1.jpeg" alt="Portrait of Lateef Adeleke">
-  </div>
-</section>
+    <img class="portrait" src="/assets/img/IMG_DBB163E1E59E-1.jpeg" alt="Lateef Adeleke" width="256" height="282">
+  </section>
 
-<section class="credential-strip">
-  <div class="shell credential-grid">
-
-    <a class="credential credential-link"
-       href="https://www.elararchive.org/dk0831"
-       target="_blank"
-       rel="noopener">
-      <strong>ELDP Principal Investigator</strong>
-      <span>Multi-year Uneme documentation project</span>
-      <small>ELAR →</small>
-    </a>
-
-    <a class="credential credential-link"
-       href="https://aclanthology.org/2026.africanlp-main.14/"
-       target="_blank"
-       rel="noopener">
-      <strong>AfricaNLP 2026</strong>
-      <span>Linguistically informed ASR evaluation</span>
-      <small>ACL Anthology →</small>
-    </a>
-
-    <a class="credential credential-link"
-       href="https://www.linkedin.com/company/nigerian-languages-data-sci-tech-conference-nldstc"
-       target="_blank"
-       rel="noopener">
-      <strong>Indigenous NLP Excellence Award</strong>
-      <span>NLDSTC Awards · 2026</span>
-      <small>Award announcement →</small>
-    </a>
-
-    <a class="credential credential-link"
-       href="https://www.sas.rochester.edu/lin/news/2025-06-18-adeleke.html"
-       target="_blank"
-       rel="noopener">
-      <strong>Donald M. &amp; Janet C. Barnard Fellow</strong>
-      <span>University of Rochester · 2025–2026</span>
-      <small>Fellowship announcement →</small>
-    </a>
-
-  </div>
-</section>
-<section class="section">
-  <div class="shell">
-    <div class="section-head">
-      <p class="kicker">Research program</p>
-      <h2>From primary language data to better language technology</h2>
-      <p class="lead">I work across a research pipeline that is often split across different disciplines: collecting and documenting language data, turning it into structured corpora, analyzing linguistic systems and variation, training computational models, and using linguistic knowledge to understand model behavior.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card"><h3>Low-Resource Speech Technology</h3><p>ASR, cross-lingual transfer, data-efficient adaptation, naturalistic speech, style mismatch, and robust evaluation for languages with limited training data.</p><div class="tag-row"><span class="tag">ASR</span><span class="tag">Whisper</span><span class="tag">XLS-R</span><span class="tag">Cross-lingual transfer</span></div></article>
-      <article class="card"><h3>Documentation, Corpora & Resources</h3><p>Community-based fieldwork, audiovisual documentation, annotation, corpus building, lexical resources, multilingual dictionaries, and archival workflows designed for both linguistic and computational reuse.</p><div class="tag-row"><span class="tag">ELAN</span><span class="tag">FLEx</span><span class="tag">ELAR</span><span class="tag">Corpus design</span></div></article>
-      <article class="card"><h3>Grammar, Variation & AI Evaluation</h3><p>Tense, aspect, negation, grammatical tone, clause structure, variation, and model-error analysis.</p><div class="tag-row"><span class="tag">Tone</span><span class="tag">TAM</span><span class="tag">Variation</span><span class="tag">Error analysis</span></div></article>
-    </div>
-  </div>
-</section>
-
-
-<section class="section">
-  <div class="shell">
-    <div class="feature">
+  <section class="home-section" id="projects">
+    <div class="section-heading"><h2>Selected projects</h2><a href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+    <article class="project-feature">
+      <img src="/assets/img/IMG_4995.JPG" alt="Recording session in Uneme-Ekpedo, Nigeria" loading="lazy">
       <div>
-        <p class="kicker">Featured publication</p>
-        <h2>Linguistically Informed Evaluation of Multilingual ASR for African Languages</h2>
-        <p>Standard aggregate metrics can obscure what speech systems actually learn about low-resource tonal languages. This work evaluates multilingual ASR on Yorùbá and Uneme with character-, phonological-feature-, and tone-sensitive measures, revealing systematic model behavior hidden by word-level accuracy alone.</p>
-        <p><a href="https://aclanthology.org/2026.africanlp-main.14/">Read on ACL Anthology →</a></p>
+        <p class="meta">Endangered Languages Documentation Programme</p>
+        <h3>Documenting Uneme</h3>
+        <p>I lead an ELDP-funded project documenting the language, oral histories and indigenous iron technology of Uneme-speaking communities.</p>
+        <div class="link-list"><a href="https://www.elararchive.org/dk0831">ELAR archive</a><a href="/fieldwork/">Fieldwork</a></div>
       </div>
-      <div class="feature-meta"><strong>AfricaNLP 2026 · EACL</strong><p>Fei-Yueh Chen, Lateef Adeleke & C. M. Downey</p><strong>Focus</strong><p>Multilingual ASR · African languages · phonological evaluation · tone</p><strong>Languages</strong><p>Yorùbá · Uneme</p></div>
+    </article>
+    <div class="project-pair">
+      <article>
+        <h3>Low-resource speech recognition</h3>
+        <p>Adapting ASR models to small documentary corpora, with a focus on speaking style, transfer learning and evaluation.</p>
+        <div class="link-list"><a href="https://github.com/LateefAdeleke/uneme-asr-style-generalization">Code</a><a href="/research/#speech">Research</a></div>
+      </article>
+      <article>
+        <h3>Grammar and variation</h3>
+        <p>Corpus-based research on grammatical tone, negation, tense and aspect, and morphosyntax in Uneme and related Edoid languages.</p>
+        <div class="link-list"><a href="/research/#grammar">Research</a></div>
+      </article>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="section alt">
-  <div class="shell">
-    <div class="section-head"><p class="kicker">Featured project</p><h2>Documenting Uneme language, variation, and indigenous knowledge</h2><p class="lead">I lead an ELDP-funded, multi-year documentation project on Uneme, an Edoid language of Nigeria. The project combines naturalistic audiovisual documentation with corpus development, grammatical analysis, lexical resources, archival outputs, and speech technology.</p></div>
-    <div class="grid-3">
-      <div class="card"><h3>Document</h3><p>Naturalistic discourse, oral histories, cultural practices, traditional knowledge, material culture, and targeted linguistic elicitation.</p></div>
-      <div class="card"><h3>Structure</h3><p>Transcription, annotation, grammatical analysis, variation across communities, and an Uneme–English multimedia lexical resource.</p></div>
-      <div class="card"><h3>Model</h3><p>Speech datasets and low-resource ASR experiments that test how modern models handle naturalistic, tonal, and highly constrained-data conditions.</p></div>
-    </div>
-    <p style="margin-top:1.5rem"><a href="/projects/"><strong>Explore projects and resources →</strong></a></p>
-  </div>
-</section>
+  <section class="home-section" id="publications">
+    <div class="section-heading"><h2>Selected publication</h2><a href="/publications/">All publications <span aria-hidden="true">↗</span></a></div>
+    <article class="publication">
+      <h3><a href="https://aclanthology.org/2026.africanlp-main.14/">Linguistically Informed Evaluation of Multilingual ASR for African Languages</a></h3>
+      <p>Fei-Yueh Chen, <strong>Lateef Adeleke</strong>, and C. M. Downey</p>
+      <p class="meta">AfricaNLP at EACL, 2026 · <a href="https://aclanthology.org/2026.africanlp-main.14/">Paper</a></p>
+    </article>
+  </section>
 
-<section class="section">
-  <div class="shell">
-    <div class="section-head"><p class="kicker">Recent highlights</p><h2>News & recognition</h2></div>
-    <div class="news-list">
-      <div class="news-item"><div class="news-year">2026</div><div><strong>Awarded the 2026 Indigenous NLP Excellence Award</strong> — Nigerian Languages Data and Sci-Tech Conference.</div></div>
-      <div class="news-item"><div class="news-year">2026</div><div><strong>EACL</strong> — Attended EACL (19th Conference of the European Chapter of the ACL), Rabat.</div></div>
-      <div class="news-item"><div class="news-year">2025</div><div><strong>  Training</strong> — Completed ELDP Language Documentation Training, Berlin.</div></div>
-      <div class="news-item"><div class="news-year">2025</div><div><strong>Awarded the Donald M. and Janet C. Barnard Fellowship</strong> — University of Rochester.</div></div>
-      <div class="news-item"><div class="news-year">2025</div><div><strong> Awarded ELDP Individual Graduate Scholarship</strong> — began the documentation of Uneme language and indigenous iron technology.</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="shell">
-
-    <div class="section-head">
-      <p class="kicker">Scholarly Engagement</p>
-      <h2>Selected Talks &amp; Presentations</h2>
-      <p class="lead">
-        Recent presentations spanning low-resource speech technology,
-        African language structure, grammatical theory, and language documentation.
-      </p>
-    </div>
-
-    <div class="news-list">
-
-      <div class="news-item">
-        <div class="news-year">2026</div>
-        <div>
-          <strong>Linguistically Informed Evaluation of Multilingual ASR in African Languages</strong>
-          <br>
-          <span>7th Workshop on African Natural Language Processing (AfricaNLP), Rabat, Morocco</span>
-        </div>
-      </div>
-
-      <div class="news-item">
-        <div class="news-year">2026</div>
-        <div>
-          <strong>Reflexes of Movement in Uneme</strong>
-          <br>
-          <span>55th Colloquium on African Languages and Linguistics, Leiden</span>
-        </div>
-      </div>
-
-      <div class="news-item">
-        <div class="news-year">2026</div>
-        <div>
-          <strong>Polarity-Conditioned Asymmetries in Uneme</strong>
-          <br>
-          <span>57th Annual Conference on African Linguistics (ACAL 57), Buffalo, New York</span>
-        </div>
-      </div>
-
-      <div class="news-item">
-        <div class="news-year">2026</div>
-        <div>
-          <strong>Reflexes of Movement in Uhami</strong>
-          <br>
-          <span>57th Annual Conference on African Linguistics (ACAL 57), Buffalo, New York</span>
-        </div>
-      </div>
-
-      <div class="news-item">
-        <div class="news-year">2025</div>
-        <div>
-          <strong>Research Presentation</strong>
-          <br>
-          <span>Department of Linguistics Omnibus Meeting, University of Rochester</span>
-        </div>
-      </div>
-
-      <div class="news-item">
-        <div class="news-year">2025</div>
-        <div>
-          <strong>Morphosyntax of TAM and Negation in Uhami</strong>
-          <br>
-          <span>56th Annual Conference on African Linguistics (ACAL 56), University of Minnesota</span>
-        </div>
-      </div>
-
-    </div>
-
-    <p style="margin-top:1.5rem;">
-      <a href="/cv/">
-        <strong>See full academic record →</strong>
-      </a>
-    </p>
-
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="shell">
-    <div class="section-head">
-
-      <p class="kicker">Broader vision</p>
-
-      <p class="lead">
-        African languages shouldn't remain passive "low-resource benchmarks".
-        They should actively contribute to both linguistic theory and the design
-        of next-generation language technology.
-      </p>
-
-      <p class="lead">
-        As a long-term goal, I want to develop research approaches in which
-        language documentation, linguistic theory, corpus development, and
-        machine learning reinforce one another. I am especially interested in
-        technologies that work with the realities of underdescribed languages—
-        limited data, naturalistic speech, tonal and morphological complexity,
-        and speaker and dialect variation.
-      </p>
-
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="shell">
-    <div class="feature">
-      <div>
-        <p class="kicker">Collaboration</p>
-        <h2>Interested in collaborating?</h2>
-
-        <p>
-          I welcome conversations with researchers, language communities, research labs,
-          and organizations. I am especially interested in collaborations that connect
-          <strong> data, language structure, and computational modeling</strong>
-          in ways that expand both scientific understanding and technological access.
-        </p>
-
-        <div class="button-row">
-          <a class="btn primary" href="mailto:ladeleke@rochester.edu">
-            Email me
-          </a>
-
-          <a class="btn"
-             href="https://github.com/LateefAdeleke"
-             target="_blank"
-             rel="noopener">
-            GitHub
-          </a>
-
-          <a class="btn"
-             href="https://scholar.google.com/citations?user=X0P-tGcAAAAJ&hl=en"
-             target="_blank"
-             rel="noopener">
-            Google Scholar
-          </a>
-        </div>
-      </div>
-
-      <div class="feature-meta">
-        <strong>Research areas</strong>
-        <p>
-          Low-resource ASR · African languages · Language documentation · 
-          Corpus development · Linguistically informed AI
-        </p>
-
-        <strong>Potential collaborations</strong>
-        <p>
-          Research projects · Speech datasets · Model evaluation ·
-          Language-resource development · Workshops &amp; invited talks
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+  <section class="home-section" id="news">
+    <div class="section-heading"><h2>News</h2></div>
+    <ul class="news-list">
+      <li><time datetime="2026">2026</time><span>Received the <a href="https://www.linkedin.com/company/nigerian-languages-data-sci-tech-conference-nldstc">Indigenous NLP Excellence Award</a> at NLDSTC.</span></li>
+      <li><time datetime="2026">2026</time><span>Presented research on Uneme and Uhami at ACAL and CALL; co-authored work at AfricaNLP.</span></li>
+      <li><time datetime="2025">2025</time><span>Completed ELDP language documentation training in Berlin.</span></li>
+      <li><time datetime="2025">2025</time><span>Received the <a href="https://www.sas.rochester.edu/lin/news/2025-06-18-adeleke.html">Donald M. and Janet C. Barnard Fellowship</a> and an ELDP Individual Graduate Scholarship.</span></li>
+    </ul>
+  </section>
+</div>
