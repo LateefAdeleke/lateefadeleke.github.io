@@ -12,7 +12,7 @@ permalink: /research/
   </section>
   <section class="research-row" id="evaluation">
     <h2>Linguistically informed evaluation</h2>
-    <div><p>Word and character error rates can miss linguistically important distinctions. My work examines phonological features and tone in multilingual ASR for Yorùbá and Uneme.</p><p class="link-list"><a href="https://aclanthology.org/2026.africanlp-main.14/">AfricaNLP 2026 paper</a></p></div>
+    <div><p>Word and character error rates can miss linguistically important distinctions. Our work examines phonological features and tone in multilingual ASR for Yorùbá and Uneme.</p><p class="link-list"><a href="https://aclanthology.org/2026.africanlp-main.14/">AfricaNLP 2026 paper</a></p></div>
   </section>
   <section class="research-row" id="grammar">
     <h2>Grammar and variation</h2>
