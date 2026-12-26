@@ -1,11 +1,11 @@
 ---
 layout: default
-title: CV
+title: "CV & Résumé"
 description: "Academic curriculum vitae and industry résumé of Lateef Adeleke, PhD candidate in Linguistics at the University of Rochester."
 permalink: /cv/
 ---
 <div class="shell inner-page">
-  <header class="page-heading"><h1>CV &amp; résumé</h1></header>
+  <header class="page-heading"><h1>CV &amp; Résumé</h1></header>
   <section class="research-row">
     <h2>Academic CV</h2>
     <div>
@@ -14,10 +14,10 @@ permalink: /cv/
     </div>
   </section>
   <section class="research-row">
-    <h2>Industry CV</h2>
+    <h2>Résumé</h2>
     <div>
       <p>A focused résumé for applied NLP, speech technology, language data engineering and industry research roles.</p>
-      <p><a class="primary-link" href="/cv/Lateef_Adeleke_Industry_CV.pdf">View industry CV (PDF) <span aria-hidden="true">↗</span></a></p>
+      <p><a class="primary-link" href="/cv/Lateef_Adeleke_Industry_CV.pdf">View résumé (PDF) <span aria-hidden="true">↗</span></a></p>
     </div>
   </section>
 </div>

@@ -1,11 +1,11 @@
 ---
 layout: default
 title: Research
-description: "Research by Lateef Adeleke on low-resource speech technology, documentary linguistics, corpus-accountable grammar, variation, and linguistically informed AI evaluation."
+description: "Research by Lateef Adeleke on low-resource language technology, documentary linguistics, dataset development, corpus-accountable grammar, variation, and linguistically informed AI evaluation."
 permalink: /research/
 ---
 <div class="shell inner-page">
-  <header class="page-heading"><h1>Research</h1><p>My research connects language documentation, grammatical analysis and computational linguistics. I work primarily on Uneme and related Edoid languages.</p></header>
+  <header class="page-heading"><h1>Research</h1><p>My research connects language documentation, dataset development, grammatical analysis and computational linguistics. I work primarily on Uneme and related Edoid languages.</p></header>
   <section class="research-row" id="speech">
     <h2>Low-resource speech recognition</h2>
     <div><p>How can speech models learn from small, diverse documentary corpora? I investigate cross-lingual transfer, data-efficient adaptation and the effect of naturalistic versus constrained speech on ASR performance.</p><p class="link-list"><a href="https://github.com/LateefAdeleke/uneme-asr-style-generalization">Experiments and code</a></p></div>
@@ -20,6 +20,6 @@ permalink: /research/
   </section>
   <section class="research-row" id="documentation">
     <h2>Documentation and corpus development</h2>
-    <div><p>I collect and annotate audiovisual recordings and develop lexical and grammatical resources. My aim is to make documentary corpora useful for descriptive research, community access and speech technology.</p><p class="link-list"><a href="/fieldwork/">Fieldwork</a><a href="https://www.elararchive.org/dk0831">Uneme archive</a></p></div>
+    <div><p>I develop annotated speech and text datasets, structured corpora, lexical resources and grammatical annotations from field data. These resources support linguistic research, community access and low-resource language technology.</p><p class="link-list"><a href="/fieldwork/">Fieldwork</a><a href="https://www.elararchive.org/dk0831">Uneme archive</a></p></div>
   </section>
 </div>

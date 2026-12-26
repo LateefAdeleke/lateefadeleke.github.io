@@ -1,24 +1,23 @@
 ---
 layout: default
 title: "Lateef Adeleke | Low-Resource Language Technology & Linguistics"
-description: "Lateef Adeleke is a PhD researcher in linguistics working on low-resource speech technology, language documentation, African languages, and linguistically informed AI."
+description: "Lateef Adeleke is a PhD researcher in linguistics working on language documentation, language data development, low-resource NLP, and African languages."
 ---
 <div class="shell">
   <section class="intro">
     <div class="intro-text">
       <h1>Lateef Adeleke</h1>
       <p class="affiliation">PhD Candidate in Linguistics<br>University of Rochester</p>
-      <p>I study African languages and develop speech technologies for languages with limited resources. My current research focuses on Uneme, an Edoid language of Nigeria, combining fieldwork, grammatical description and automatic speech recognition.</p>
+      <p>I work on language documentation, dataset development and low-resource language technology, with a focus on African languages. My current research centers on Uneme, an Edoid language of Nigeria, combining fieldwork, grammatical analysis and computational linguistics.</p>
       <div class="link-list">
         <a href="mailto:ladeleke@rochester.edu">Email</a>
         <a href="/cv/LATEEF_ADETUNJI_ADELEKE_CV.pdf">Academic CV</a>
-        <a href="/cv/Lateef_Adeleke_Industry_CV.pdf">Industry CV</a>
+        <a href="/cv/Lateef_Adeleke_Industry_CV.pdf">Résumé</a>
         <a href="https://scholar.google.com/citations?user=X0P-tGcAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://github.com/LateefAdeleke">GitHub</a>
         <a href="https://huggingface.co/ladeleke">Hugging Face</a>
       </div>
     </div>
-    <img class="portrait" src="/assets/img/IMG_DBB163E1E59E-1.jpeg" alt="Lateef Adeleke" width="256" height="282">
   </section>
 
   <section class="home-section" id="projects">
@@ -28,7 +27,7 @@ description: "Lateef Adeleke is a PhD researcher in linguistics working on low-r
       <div>
         <p class="meta">Endangered Languages Documentation Programme</p>
         <h3>Documenting Uneme</h3>
-        <p>I lead an ELDP-funded project documenting the language, oral histories and indigenous iron technology of Uneme-speaking communities.</p>
+        <p>I lead an ELDP-funded project documenting Uneme language, oral histories and indigenous iron technology, and developing annotated corpora and lexical resources.</p>
         <div class="link-list"><a href="https://www.elararchive.org/dk0831">ELAR archive</a><a href="/fieldwork/">Fieldwork</a></div>
       </div>
     </article>

@@ -12,6 +12,6 @@ permalink: /fieldwork/
     <figure><img src="/assets/img/gbenga.png" alt="Grammatical elicitation session in Uneme" loading="lazy"><figcaption>Grammatical elicitation with Gabriel, Uneme-Ekpedo, 2025.</figcaption></figure>
     <figure><img src="/assets/img/lawal.png" alt="Narrative documentation session in Uneme" loading="lazy"><figcaption>Narrative session with Hon. Lawal, Uneme-Ekpedo, 2025.</figcaption></figure>
   </div>
-  <section class="research-row"><h2>Collecting and annotating data</h2><div><p>My fieldwork combines spontaneous conversations, narratives, procedural demonstrations, interviews and targeted grammatical elicitation. I transcribe, translate and annotate recordings using ELAN, FLEx and SayMore.</p></div></section>
+  <section class="research-row"><h2>Collecting and annotating data</h2><div><p>My fieldwork combines spontaneous conversations, narratives, procedural demonstrations, interviews and targeted grammatical elicitation. I transcribe, translate and annotate recordings using ELAN, FLEx and SayMore to develop structured language datasets and resources.</p></div></section>
   <section class="research-row"><h2>Community collaboration</h2><div><p>This ELDP-funded work is made possible by speakers, community researchers, consultants, research assistants and elders. The resulting resources support both linguistic research and longer-term community access to language and cultural materials.</p></div></section>
 </div>
