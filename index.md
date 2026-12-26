@@ -15,7 +15,6 @@ description: "Lateef Adeleke is a PhD researcher in linguistics working on langu
         <a href="/cv/Lateef_Adeleke_Industry_CV.pdf">Résumé</a>
         <a href="https://scholar.google.com/citations?user=X0P-tGcAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://github.com/LateefAdeleke">GitHub</a>
-        <a href="https://huggingface.co/ladeleke">Hugging Face</a>
       </div>
     </div>
   </section>
