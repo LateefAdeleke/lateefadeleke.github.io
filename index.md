@@ -8,7 +8,7 @@ description: "Lateef Adeleke is a PhD researcher in linguistics working on langu
     <div class="intro-text">
       <h1>Lateef Adeleke</h1>
       <p class="affiliation">PhD Candidate in Linguistics<br>University of Rochester</p>
-      <p>I work on language documentation, dataset development and low-resource language technology, with a focus on African languages. My current research centers on Uneme, an Edoid language of Nigeria, combining fieldwork, grammatical analysis and computational linguistics.</p>
+      <p>I work on language documentation, dataset development and low-resource language technology, with a focus on African languages. I combine fieldwork, grammatical analysis and computational linguistics.</p>
       <div class="link-list">
         <a href="mailto:ladeleke@rochester.edu">Email</a>
         <a href="/cv/LATEEF_ADETUNJI_ADELEKE_CV.pdf">Academic CV</a>
